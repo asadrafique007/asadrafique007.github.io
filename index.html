@@ -2232,7 +2232,7 @@ body.dark .stop.active{color:var(--white)}
 }
 </style>
 </head>
-<body class="introActive">
+<body class="introActive theme-dark">
 <a class="skipLink" href="#main">Skip to content</a>
 
 <div id="stageBg" aria-hidden="true"></div>
@@ -2265,7 +2265,7 @@ body.dark .stop.active{color:var(--white)}
     <a href="https://www.linkedin.com/in/malik-muhammad-asad-rafiq-983a5133a/" target="_blank" rel="noopener">LinkedIn</a>
     <a href="https://www.kaggle.com/asad36302" target="_blank" rel="noopener">Kaggle</a>
     <a href="mailto:asadrafique610@gmail.com">Email</a>
-    <button id="themeBtn" type="button" aria-label="Theme: automatic. Activate to switch theme"><span aria-hidden="true">◐</span><span class="tword"> Auto</span></button>
+    <button id="themeBtn" type="button" aria-label="Theme: dark. Activate to switch theme"><span aria-hidden="true">☾</span><span class="tword"> Dark</span></button>
     <button id="motionBtn" type="button" aria-pressed="true" aria-label="Motion on. Activate to turn animations off"><span aria-hidden="true">✦</span><span class="tword"> Motion</span></button>
   </nav>
 </header>
@@ -3149,12 +3149,12 @@ window.addEventListener("resize", function(){
 
 /* dark / light theme option: Auto (scene-led) → Dark → Light.
    The sunset scroll is kept in every theme. In-memory only. */
-window.__themeMode = "auto";
+window.__themeMode = "dark";
 (function(){
   var btn = document.getElementById("themeBtn");
   if(!btn) return;
-  var modes = ["auto","dark","light"],
-      labels = {auto:"◐ Auto", dark:"☾ Dark", light:"☀ Light"};
+  var modes = ["dark","light"],
+      labels = {dark:"☾ Dark", light:"☀ Light"};
   btn.addEventListener("click", function(e){
     /* A theme click only changes the theme: it must never reach the
        click-anywhere handler that advances to the next section. And
